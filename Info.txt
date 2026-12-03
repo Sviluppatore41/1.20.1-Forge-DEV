@@ -3,7 +3,7 @@ IndustrialCraft 2 FE    Done                  ETC
         ├── Advanced Solar Panels   Done      ├─
         ├── Gravitation Suite   Done          ├──Xycraft 1.4.7 "only-crystal-animation*rendering,ore*1 and 1.5.2 C" Done
         ├── Gravitation Suite Reload  Done    ├─AE2-foxwhitetechnologies/foxiwhitee
-        ├── GregTech 4   Januar               ├─DartCraft 10%
+        ├── GregTech 4   Januar 25%False     ├─DartCraft 10%
         ├── ic2 tablet für reactor {custom}   ├─
         ├──                                   ├─FoxEternity-Avar/AE2 Done
         ├── ReactorStuff false                ├─
@@ -32,8 +32,8 @@ https://gregtech.overminddl1.com/downloads/
 │10/26/2026 53.ogg                                      │10.25.2026 Fix-drops-Avaritia{WorldBreaker} Molecular │11/20/2026 GraviSuite Fly Key Sg
 │10/26/2026 Block/Scanner-∞                             │10.25.2026 Add "INM": "false/true" For INT ITEM       │11/29/2026 GraviSuiteRel drill/null/energ/silk_touch
 │10/27/2026 Connect cable/th/eo/ic2,Mm                  │11/05/2026 fix INM for wither skel  [molecular.json]  │11/29/2026 Chargepads Resources/tag/pickaxe/Iron
-│10/27/2026 Box /Ender IO-Capacitor Bank                │11/11/2026 Fix-drops Outp 2-S MolecularT              │IC2ToAE2 add Interface[mix*addons]
-│10/29/2026 Sounds Fix 0/100 Setting minecraft          │ ---------------------------------------------------- │
+│10/27/2026 Box /Ender IO-Capacitor Bank                │11/11/2026 Fix-drops Outp 2-S MolecularT              │IC2ToAE2 add Interface[mix*addons-Aut*protScan]
+│10/29/2026 Sounds Fix 0/100 Setting minecraft          │ ---------------------------------------------------- │IC2ToAE2 add[mix/import/export*addons-Aut*protScan]
 │10/29/2026 Fix/Output/Mech                             │     CompactWindmills                                 │
 │11/1/2026 Fix FluidCell/für-JEI                        │            │                                         │
 │11/1/2026 Fix FluidCell world                          │11/12/2026 Wind-wrench/UP                             │

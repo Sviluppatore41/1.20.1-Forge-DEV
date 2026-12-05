@@ -34,7 +34,7 @@ https://gregtech.overminddl1.com/downloads/
 │10/27/2026 Connect cable/th/eo/ic2,Mm                  │11/05/2026 fix INM for wither skel  [molecular.json]  │11/29/2026 Chargepads Resources/tag/pickaxe/Iron
 │10/27/2026 Box /Ender IO-Capacitor Bank                │11/11/2026 Fix-drops Outp 2-S MolecularT              │IC2ToAE2 add Interface[mix*addons-Aut*protScan]
 │10/29/2026 Sounds Fix 0/100 Setting minecraft          │ ---------------------------------------------------- │IC2ToAE2 add[mix/import/export*addons-Aut*protScan]
-│10/29/2026 Fix/Output/Mech                             │     CompactWindmills                                 │
+│10/29/2026 Fix/Output/Mech                             │     CompactWindmills                                 │12/5/2026 GraviSuiteRel/Vajra/silk_touch
 │11/1/2026 Fix FluidCell/für-JEI                        │            │                                         │
 │11/1/2026 Fix FluidCell world                          │11/12/2026 Wind-wrench/UP                             │
 │11/14/2026 Key-set                                     │11/14/2026 Gui and bl                                 │

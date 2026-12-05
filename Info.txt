@@ -64,8 +64,8 @@ https://gregtech.overminddl1.com/downloads/
 │11/29/2026 Render Cable 3/mods                         │
 │11/29/2026 Crash CableVisual                           │
 │11/29/2026 Connect cable /Mek/UN                       │
-│DrilIrid/silk_touch
-│Radiat/mods/sett
+│12/5/2026 DrilIrid/silk_touch
+│12/5/2026 Radiat/mods/sett
 
 
 

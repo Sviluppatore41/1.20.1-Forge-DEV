@@ -33,7 +33,7 @@ IndustrialCraft 2 FE    Done                  ETC
 │10/27/2026 Box /Ender IO-Capacitor Bank                │11/11/2026 Fix-drops Outp 2-S MolecularT              │IC2ToAE2 add Interface[mix*addons-Aut*protScan]
 │10/29/2026 Sounds Fix 0/100 Setting minecraft          │ ---------------------------------------------------- │IC2ToAE2 add[mix/import/export*addons-Aut*protScan]
 │10/29/2026 Fix/Output/Mech                             │     CompactWindmills                                 │12/5/2026 GraviSuiteRel/Vajra/silk_touch
-│11/1/2026 Fix FluidCell/für-JEI                        │            │                                         │
+│11/1/2026 Fix FluidCell/für-JEI                        │            │                                         │12/7/2026 IC2ToAE2/Full/EnergyNet
 │11/1/2026 Fix FluidCell world                          │11/12/2026 Wind-wrench/UP                             │
 │11/14/2026 Key-set                                     │11/14/2026 Gui and bl                                 │
 │11/1/2026 render cable(INT)                            │------------------------------------------------------│
@@ -43,7 +43,7 @@ IndustrialCraft 2 FE    Done                  ETC
 │11/8/2026 Energy O Mat(button)                         │11/12/2026 adds IconSoundGui/off/on                   │
 │11/8/2026 Trade O mat(button)                          │11/12/2026 adds GuiIconSound/tr/fe                    │
 │11/8/2026 Metal Former(button)                         │11/20/2026 adds Int Curios , Tag                      │
-│11/8/2026 Recipes-Ae2                                  │                                                      │
+│11/8/2026 Recipes-Ae2                                  │12/7/2026 adds Mech/IT1                               │
 │11/8/2026 Cable Rech                                   │                                                      │
 │11/11/2026 Furnace Tags                                │                                                      │
 │11/11/2026 CannerBE  crash                             │                                                      │

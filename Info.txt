@@ -45,9 +45,9 @@ IndustrialCraft 2 FE    Done                  ETC
 │11/8/2026 Metal Former(button)                         │11/20/2026 adds Int Curios , Tag                      │
 │11/8/2026 Recipes-Ae2                                  │12/7/2026 adds Mech/IT1                               │
 │11/8/2026 Cable Rech                                   │12/7/2026 adds IntegrationJade                        │
-│11/11/2026 Furnace Tags                                │                                                      │
-│11/11/2026 CannerBE  crash                             │                                                      │
-│11/11/2026 ReactorBE-Sound                             │                                                      │
+│11/11/2026 Furnace Tags                                │12/8/2026 adds JeiIntegrationMassFabricator           │
+│11/11/2026 CannerBE  crash                             │12/8/2026 adds JeiIntegrationWorkBench                │
+│11/11/2026 ReactorBE-Sound                             │12/8/2026 adds JeiIntegrationBatchCrafter             │
 │11/12/2026 Wind recipe                                 │                                                      │
 │11/12/2026 EnergyBoom[-%]                              │                                                      │
 │11/14/2026 EnergyNet                                   │                                                      │

@@ -12,7 +12,7 @@ IndustrialCraft 2 FE    Done                  ETC
         ├── CompactWindmills  Done            ├─
         ├── IC2ToAE2 Done                     ├─
         ├── IC2/EnergyControl/False/VieleError├─
-        └── AdvancedReactors/ProgrammerHero
+        └── AdvancedReactors Done             ├─
  
 
 

@@ -64,11 +64,11 @@ IndustrialCraft 2 FE    Done                  ETC
 │11/29/2026 Connect cable /Mek/UN                       │
 │12/5/2026 DrilIrid/silk_touch
 │12/5/2026 Radiat/mods/sett
-
-
-
-
-
+│12/11/2026 .Json/lang
+│12/11/2026 Gui/RD
+│
+│
+│
 
 
 

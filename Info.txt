@@ -23,32 +23,32 @@ IC 2 FE    Done                  ETC
                                                Public CurseForge / Mods
                                                    10/30/2026➡️➡️➡️➡️➡️ 05.2026 Fixes/CurseF
                                                      Fixes                                 
-│              IndustrialCraft 2 FE                     │     Advanced Solar Panels       For ic2fe            │                 ETC
-│                │                                      │       │                                              │                 │
-│10/24/2026 Transformer-gui                             │10.24.2026 molecular.json-count{INT}2147              │11/20/2026 GraviSuite Vajra ModeS Block
-│10/24/2026 Recipes.json - count                        │10.24.2026 Fix Input-Gui-Molecular and Panels         │11/20/2026 GraviSuiteReload Vajra block dest
-│10/26/2026 53.ogg                                      │10.25.2026 Fix-drops-Avaritia{WorldBreaker} Molecular │11/20/2026 GraviSuite Fly Key Sg
-│10/26/2026 Block/Scanner-∞                             │10.25.2026 Add "INM": "false/true" For INT ITEM       │11/29/2026 GraviSuiteRel drill/null/energ/silk_touch
-│10/27/2026 Connect cable/th/eo/ic2,Mm                  │11/05/2026 fix INM for wither skel  [molecular.json]  │11/29/2026 Chargepads Resources/tag/pickaxe/Iron
-│10/27/2026 Box /Ender IO-Capacitor Bank                │11/11/2026 Fix-drops Outp 2-S MolecularT              │12/5/2026 GraviSuiteRel/Vajra/silk_touch
-│10/29/2026 Sounds Fix 0/100 Setting minecraft          │ ---------------------------------------------------- │12/7/2026 IC2ToAE2/Full/EnergyNet
-│10/29/2026 Fix/Output/Mech                             │     CompactWindmills                                 │12/17/2026 IC2ToAE2 Integration Refined Storage
-│11/1/2026 Fix FluidCell/für-JEI                        │            │                                         │12/17/2026 IC2ToAE2 Upgrade-RMB[M]
-│11/1/2026 Fix FluidCell world                          │11/12/2026 Wind-wrench/UP                             │
-│11/14/2026 Key-set                                     │11/14/2026 Gui and bl                                 │
-│11/1/2026 render cable(INT)                            │------------------------------------------------------│
-│11/3/2026 Upgrade-ID ct/jei                            │            IC2DEP                                    │
-│11/4/2026 Cable and mechanism                          │            │                                         │
-│11/5/2026 Cable/IC2-VoltageCable                       │11/12/2026 adds ore/raw  and config/GuiTooltip'tr/fe  │
-│11/8/2026 Energy O Mat(button)                         │11/12/2026 adds IconSoundGui/off/on                   │
-│11/8/2026 Trade O mat(button)                          │11/12/2026 adds GuiIconSound/tr/fe                    │
-│11/8/2026 Metal Former(button)                         │11/20/2026 adds Int Curios , Tag                      │
-│11/8/2026 Recipes-Ae2                                  │12/7/2026 adds Mech/IT1                               │
-│11/8/2026 Cable Rech                                   │12/7/2026 adds IntegrationJade                        │
-│11/11/2026 Furnace Tags                                │12/8/2026 adds JeiIntegrationMassFabricator           │
-│11/11/2026 CannerBE  crash                             │12/8/2026 adds JeiIntegrationWorkBench                │
-│11/11/2026 ReactorBE-Sound                             │12/8/2026 adds JeiIntegrationBatchCrafter             │
-│11/12/2026 Wind recipe                                 │                                                      │
+│              IndustrialCraft 2 FE                     │     Advanced Solar Panels       For ic2fe            │                 ETC                                                    ExtIC
+│                │                                      │       │                                              │                 │                                           │           │ Idees
+│10/24/2026 Transformer-gui                             │10.24.2026 molecular.json-count{INT}2147              │11/20/2026 GraviSuite Vajra ModeS Block                      │Leaves Molec
+│10/24/2026 Recipes.json - count                        │10.24.2026 Fix Input-Gui-Molecular and Panels         │11/20/2026 GraviSuiteReload Vajra block dest                 │Auto Turning
+│10/26/2026 53.ogg                                      │10.25.2026 Fix-drops-Avaritia{WorldBreaker} Molecular │11/20/2026 GraviSuite Fly Key Sg                             │Macerator x2
+│10/26/2026 Block/Scanner-∞                             │10.25.2026 Add "INM": "false/true" For INT ITEM       │11/29/2026 GraviSuiteRel drill/null/energ/silk_touch         │Furnace x2
+│10/27/2026 Connect cable/th/eo/ic2,Mm                  │11/05/2026 fix INM for wither skel  [molecular.json]  │11/29/2026 Chargepads Resources/tag/pickaxe/Iron             │Reactor[Tile] and Items for Radiation
+│10/27/2026 Box /Ender IO-Capacitor Bank                │11/11/2026 Fix-drops Outp 2-S MolecularT              │12/5/2026 GraviSuiteRel/Vajra/silk_touch                     │Metal Former x2
+│10/29/2026 Sounds Fix 0/100 Setting minecraft          │ ---------------------------------------------------- │12/7/2026 IC2ToAE2/Full/EnergyNet                            │Auto-Replicator 
+│10/29/2026 Fix/Output/Mech                             │     CompactWindmills                                 │12/17/2026 IC2ToAE2 Integration Refined Storage              │Upgrades-compress_ic2
+│11/1/2026 Fix FluidCell/für-JEI                        │            │                                         │12/17/2026 IC2ToAE2 Upgrade-RMB[M]                           │Reactor-Chamber-Upgr
+│11/1/2026 Fix FluidCell world                          │11/12/2026 Wind-wrench/UP                             │                                                             │Drill and Vajra-EXTR
+│11/14/2026 Key-set                                     │11/14/2026 Gui and bl                                 │                                                             │Armor+Wings=HUD/Config/tr/fe
+│11/1/2026 render cable(INT)                            │------------------------------------------------------│                                                             │
+│11/3/2026 Upgrade-ID ct/jei                            │            IC2DEP                                    │                                                             │
+│11/4/2026 Cable and mechanism                          │            │                                         │                                                             │
+│11/5/2026 Cable/IC2-VoltageCable                       │11/12/2026 adds ore/raw  and config/GuiTooltip'tr/fe  │                                                             │
+│11/8/2026 Energy O Mat(button)                         │11/12/2026 adds IconSoundGui/off/on                   │                                                             │
+│11/8/2026 Trade O mat(button)                          │11/12/2026 adds GuiIconSound/tr/fe                    │                                                             │
+│11/8/2026 Metal Former(button)                         │11/20/2026 adds Int Curios , Tag                      │                                                             │
+│11/8/2026 Recipes-Ae2                                  │12/7/2026 adds Mech/IT1                               │                                                             │
+│11/8/2026 Cable Rech                                   │12/7/2026 adds IntegrationJade                        │                                                             │
+│11/11/2026 Furnace Tags                                │12/8/2026 adds JeiIntegrationMassFabricator           │                                                             │
+│11/11/2026 CannerBE  crash                             │12/8/2026 adds JeiIntegrationWorkBench                │                                                             │
+│11/11/2026 ReactorBE-Sound                             │12/8/2026 adds JeiIntegrationBatchCrafter             │                                                             │
+│11/12/2026 Wind recipe                                 │                                                      │                                                             │
 │11/12/2026 EnergyBoom[-%]                              │                                                      │
 │11/14/2026 EnergyNet                                   │                                                      │
 │11/14/2026 Mekanism Cube- NULL-energy/ Cable/IC2       │                                                      │

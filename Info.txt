@@ -24,7 +24,7 @@ IC 2 FE    Done                  ETC
                                                    10/30/2026➡️➡️➡️➡️➡️ 05.2026 Fixes/CurseF
                                                      Fixes                                 
 │              IndustrialCraft 2 FE                     │     Advanced Solar Panels       For ic2fe            │                 ETC                                                    ExtIC
-│                │                                      │       │                                              │                 │                                           │           │ Idees
+│                │                                      │       │                                              │                 │                                           │           │  For ART 
 │10/24/2026 Transformer-gui                             │10.24.2026 molecular.json-count{INT}2147              │11/20/2026 GraviSuite Vajra ModeS Block                      │Leaves Molec
 │10/24/2026 Recipes.json - count                        │10.24.2026 Fix Input-Gui-Molecular and Panels         │11/20/2026 GraviSuiteReload Vajra block dest                 │Auto Turning
 │10/26/2026 53.ogg                                      │10.25.2026 Fix-drops-Avaritia{WorldBreaker} Molecular │11/20/2026 GraviSuite Fly Key Sg                             │Macerator x2
@@ -36,7 +36,7 @@ IC 2 FE    Done                  ETC
 │11/1/2026 Fix FluidCell/für-JEI                        │            │                                         │12/17/2026 IC2ToAE2 Upgrade-RMB[M]                           │Reactor-Chamber-Upgr
 │11/1/2026 Fix FluidCell world                          │11/12/2026 Wind-wrench/UP                             │                                                             │Drill and Vajra-EXTR
 │11/14/2026 Key-set                                     │11/14/2026 Gui and bl                                 │                                                             │Armor+Wings=HUD/Config/tr/fe
-│11/1/2026 render cable(INT)                            │------------------------------------------------------│                                                             │
+│11/1/2026 render cable(INT)                            │------------------------------------------------------│                                                             │SolarPanels-EXT
 │11/3/2026 Upgrade-ID ct/jei                            │            IC2DEP                                    │                                                             │
 │11/4/2026 Cable and mechanism                          │            │                                         │                                                             │
 │11/5/2026 Cable/IC2-VoltageCable                       │11/12/2026 adds ore/raw  and config/GuiTooltip'tr/fe  │                                                             │

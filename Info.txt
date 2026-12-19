@@ -37,7 +37,7 @@ IC 2 FE    Done                  ETC
 │11/1/2026 Fix FluidCell world                          │11/12/2026 Wind-wrench/UP                             │                                                             │Drill and Vajra-EXTR
 │11/14/2026 Key-set                                     │11/14/2026 Gui and bl                                 │                                                             │Armor+Wings=HUD/Config/tr/fe
 │11/1/2026 render cable(INT)                            │------------------------------------------------------│                                                             │SolarPanels-EXT
-│11/3/2026 Upgrade-ID ct/jei                            │            IC2DEP                                    │                                                             │
+│11/3/2026 Upgrade-ID ct/jei                            │            IC2DEP                                    │                                                             │Wireless[tile/item]
 │11/4/2026 Cable and mechanism                          │            │                                         │                                                             │
 │11/5/2026 Cable/IC2-VoltageCable                       │11/12/2026 adds ore/raw  and config/GuiTooltip'tr/fe  │                                                             │
 │11/8/2026 Energy O Mat(button)                         │11/12/2026 adds IconSoundGui/off/on                   │                                                             │
